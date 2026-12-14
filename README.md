@@ -100,3 +100,58 @@ A missing program, video, or repository earns a score of 0. A video with no audi
 ## Academic Integrity
 
 You may use artificial intelligence tools as a study aid. The program and the written explanation must be your own work. Work that you cannot explain will receive a zero.
+
+
+## Write Up 
+Name: Freesia Garcia
+Project: Music Rating Tracker
+
+### Program Description:
+For this project, I decided to create a Music Rating Tracker that lets the user enter five songs by title, what artist it is made by, and what rating they would give the song from 1.0 to 10.0. The program will calculate the average ratings from all five songs, find the highest and lowest ratings, and also will count how many of the five songs got a score of 8.0+ by the user. It will then display these results in a formatted report, saved as a text file called music-report.txt
+
+### Course Concepts Used:
+For my program, I used multiple C++ concepts that we have learned throughout this semester. To store each song's information and the array that holds the five songs, I used a struct. To organize the different tasks, I used a multitude of functions. For processing the different songs, I used loops. And to check the validity of the ratings I used if/else statements. References were used to update the highest and lowest ratings, a pointer was used to update the rating of 8.0+ count. I also used strings for song titles and artists, iostream for the inputs and outputs, and iomanp with setw to properly align the columns of the report. fstream was used to save the report to a text file.
+
+===== MUSIC RATING TRACKER =====
+
+Song 1
+Title: the feeling
+Artist: Steve Lacy
+Rating (1.0-10.0): 9.9
+
+Song 2
+Title: Werkin'
+Artist: Osamason
+Rating (1.0-10.0): 6.5
+
+Song 3
+Title: Don't Leave
+Artist: Giveon
+Rating (1.0-10.0): 8.7
+
+Song 4
+Title: Last Christmas
+Artist: Wham!
+Rating (1.0-10.0): 9.2
+
+Song 5
+Title: Ain't it Fun
+Artist: Paramore
+Rating (1.0-10.0): 7.7
+
+======== MUSIC REPORT ========
+
+Song                     Artist                   Rating
+----------------------------
+the feeling              Steve Lacy               9.9
+Werkin'                  Osamason                  6.5
+Don't Leave              Giveon                    8.7
+Last Christmas           Wham!                     9.2
+Ain't it Fun             Paramore                  7.7
+
+Average Rating: 8.4
+Lowest Rating: 6.5
+Highest Rating: 9.9
+Songs with an 8.0+ rating: 3
+
+Report saved to music-report.txt
