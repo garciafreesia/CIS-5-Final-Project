@@ -112,6 +112,9 @@ For this project, I decided to create a Music Rating Tracker that lets the user 
 ### Course Concepts Used:
 For my program, I used multiple C++ concepts that we have learned throughout this semester. To store each song's information and the array that holds the five songs, I used a struct. To organize the different tasks, I used a multitude of functions. For processing the different songs, I used loops. And to check the validity of the ratings I used if/else statements. References were used to update the highest and lowest ratings, a pointer was used to update the rating of 8.0+ count. I also used strings for song titles and artists, iostream for the inputs and outputs, and iomanp with setw to properly align the columns of the report. fstream was used to save the report to a text file.
 
+### Sample session:
+
+```
 ===== MUSIC RATING TRACKER =====
 
 Song 1
@@ -155,3 +158,4 @@ Highest Rating: 9.9
 Songs with an 8.0+ rating: 3
 
 Report saved to music-report.txt
+```
