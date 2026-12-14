@@ -2,6 +2,13 @@
 
 CIS 5 (Programming Concepts and Methodology I), Moreno Valley College, Fall 2026.
 
+## Demo Video
+
+Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
+
+**Demo video link:** _add your link here_
+
+
 ## Write Up 
 Name: Freesia Garcia
 Project: Music Rating Tracker
@@ -97,11 +104,7 @@ To compile and run the in-class example:
 g++ -std=c++17 -Wall -Wextra -o battle-demo battle-demo.cpp && ./battle-demo
 ```
 
-## Demo Video
 
-Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
-
-**Demo video link:** _add your link here_
 
 ## Submission
 
