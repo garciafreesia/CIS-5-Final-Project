@@ -2,17 +2,28 @@
 // Programming Concepts and Methodology I
 // Moreno Valley College, Fall 2026
 // Student name: Freesia Garcia
+//
+// Write your program in this file. Your program must use variables,
+// if/else, a loop, functions, at least one array, a pointer, a
+// reference, std::string, a struct, iostream, iomanip (including setw),
+// and one additional library from Week 15: fstream, cctype, or rand.
+// Classes, the vector container, and images are not allowed.
 
 #include <iostream>
 #include <string>
 #include <iomanip>
 #include <fstream>
 
+
+// Strings store the title and artist
+// and double stores decimal ratings
+
 struct Song {
   std::string title;
   std::string artist;
   double rating;
 };
+
 
 void getSongs(Song songs[], int n) {
   for (int i = 0; i < n; i++) {
@@ -49,6 +60,7 @@ void getSongs(Song songs[], int n) {
   }
 }
 
+// Calculate the average rating of all the songs
 double average(const Song songs[], int n) {
   if (n <=0 ) {
     return 0.0;
@@ -59,8 +71,10 @@ double average(const Song songs[], int n) {
     sum += songs[i].rating;
   }
 
-  return sum * 1.0 / n;
+  return sum / n;
 }
+
+// Find hi and lo ratings using references
 
 void minMax(const Song songs[], int n, double& lo, double& hi) {
   if (n <= 0) {
@@ -83,6 +97,8 @@ void minMax(const Song songs[], int n, double& lo, double& hi) {
   }
 }
 
+
+// Count songs rated 8.0 or higher with a pointer!
 void countFav(const Song songs[], int n, int* favorites) {
   int count = 0;
   for (int i = 0; i < n; i++) {
@@ -96,6 +112,8 @@ void countFav(const Song songs[], int n, int* favorites) {
     *favorites = count;
   }
 }
+
+// Display of the music report
 
 void printReport(const Song songs[], int n, double avg, double lo, double hi, int favorites) {
 
@@ -133,13 +151,13 @@ void saveReport(const Song songs[], int n, double avg, double lo, double hi, int
     return;
   }
 
-  file << "\n========== MUSIC REPORT ========== \n\n";
+  file << "\n==================== MUSIC REPORT ==================== \n\n";
 
   file << std::left
        << std::setw(25) << "Song"
        << std::setw(25) << "Artist"
        << "Rating\n";
-  file << "------------------------------------\n";
+  file << "--------------------------------------------------------\n";
 
   file << std::fixed << std::setprecision(1);
 
@@ -160,20 +178,26 @@ void saveReport(const Song songs[], int n, double avg, double lo, double hi, int
   std::cout<< "\nReport saved to music-report.txt\n";
 }
 
+
 int main() {
 
   const int N = 5;
+
   Song songs[N];
-  
+
   std::cout << "===== MUSIC RATING TRACKER =====\n";
 
   getSongs(songs, N);
+  
   double avg = average(songs, N);
+
   double lo = 0.0;
   double hi = 0.0;
+
   minMax(songs, N, lo, hi);
 
   int favorites = 0;
+
   countFav(songs, N, &favorites);
 
   printReport(songs, N, avg, lo, hi, favorites);
