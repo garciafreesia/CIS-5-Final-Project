@@ -6,10 +6,10 @@ CIS 5 (Programming Concepts and Methodology I), Moreno Valley College, Fall 2026
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-**Demo video link:** _add your link here_
+**Demo video link:** _[Demo Link](https://youtu.be/eZAYFz65DJ4)_
 
 
-## Write Up 
+## My Write Up 
 Name: Freesia Garcia
 Project: Music Rating Tracker
 
